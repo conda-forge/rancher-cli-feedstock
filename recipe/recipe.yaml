@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.15.4"
+  version: "2.16.0"
   go_ld_flags: -w -s -X main.VERSION=v${{ version }} -extldflags -static
   go_build: go build -v -buildmode=pie -trimpath -modcacherw -ldflags="${{ go_ld_flags }}"
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://github.com/rancher/cli/archive/v${{ version }}.tar.gz
-  sha256: cee1f483b13c443d448c32d2117bf5f327817aac33570c2ea10bd4b569b14eaf
+  sha256: e49dba69a763fbbf3c9e6fcca1062a7d1454908787f87112aab7880fb78faa92
 
 build:
   number: 0
